@@ -27,3 +27,7 @@ Thumbs.db
 
 *.pyc
 instance/
+
+# SQLite database files
+*.db
+*.db-journal
