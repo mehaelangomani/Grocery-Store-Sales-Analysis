@@ -37,8 +37,6 @@ Grocery-Store-Sales-Analysis/
 │   ├── import_data.py
 │   ├── run_queries.py
 │   └── verify_db.py
-│   
-│
 ├── preprocessing/
 │   ├── clean_data.py
 │   ├── inspect_data.py
@@ -60,7 +58,6 @@ Grocery-Store-Sales-Analysis/
 │   └── index.html
 │
 ├── presentation/
-│   └── Grocery_Store_Sales_Analysis_Final.pptx
 ├── app.py
 ├── requirements.txt
 ├── CHART_INSIGHTS.md
@@ -202,9 +199,7 @@ Start the Flask application:
 python app.py
 ```
 
-## Live Demo
-
-Access the deployed Grocery Store Sales Analysis dashboard:
+Open:
 
 https://grocery-store-sales-analysis-1.onrender.com/
 
@@ -239,60 +234,8 @@ The analysis identified the following findings:
 
 ## 12. Team Contributions
 
-This project was completed collaboratively by four team members as part of the Foundations of Data Engineering (FDE) mini-project.
+This project was developed collaboratively as part of the Foundations of Data Engineering (FDE) coursework.
 
-### Individual Contribution: Member 1 (Meha E)
+## Project Status
 
-- Managed the overall project repository and folder structure.
-- Designed and implemented the SQLite database.
-- Imported the cleaned dataset into the database.
-- Developed and executed SQL queries for data analysis.
-- Implemented Flask backend API endpoints.
-- Integrated the database and backend components.
-- Coordinated final project packaging and submission.
-
-### Individual Contribution: Member 2 (Sweenija G)
-
-- Collected and examined the supermarket sales dataset.
-- Inspected the dataset for missing values, duplicates and inconsistencies.
-- Performed data cleaning and preprocessing using Python and Pandas.
-- Standardized date and time formats.
-- Validated the cleaned dataset.
-- Prepared the cleaned CSV file and preprocessing report.
-
-### Individual Contribution: Member 3 (Devarshini N)
-
-- Performed exploratory data analysis on the cleaned dataset.
-- Analysed sales trends across branches and product lines.
-- Created data visualizations using Python libraries.
-- Developed at least four charts to represent important sales metrics.
-- Interpreted visualization results and identified key findings.
-- Documented the analytical insights for the project.
-
-### Individual Contribution: Member 4 (Jeshvitha K)
-
-- Developed the frontend dashboard and its overall layout.
-- Connected dashboard KPI components to Flask APIs using JavaScript fetch requests and JSON responses.
-- Displayed key performance indicators and data visualizations.
-- Implemented navigation, responsive styling, hover effects and interactive elements.
-- Added project overview, dataset information, chart descriptions, methodology and data source information to the dashboard.
-- Prepared the project presentation and documentation.
-
-## 13. Project Status
-
-The following project components have been implemented:
-
-- Data inspection and preprocessing.
-- Cleaned dataset generation.
-- SQLite database creation and verification.
-- SQL analysis queries.
-- Four data visualizations.
-- Flask backend and API endpoints.
-- Interactive frontend dashboard.
-- Project documentation and presentation preparation.
-
-## 14. Conclusion
-
-This project demonstrates how data engineering and analysis techniques can be applied to supermarket sales data to extract useful business insights.
-
-By integrating data preprocessing, SQL analysis, visualization, and web development, the project provides an accessible way to explore sales performance and customer purchasing patterns.
+The data cleaning, SQLite database, SQL analysis, Flask API and four visualizations have been completed. The frontend dashboard and final project deliverables are being integrated.
