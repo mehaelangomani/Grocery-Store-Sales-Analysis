@@ -202,9 +202,11 @@ Start the Flask application:
 python app.py
 ```
 
-Open the dashboard in your browser:
+## Live Demo
 
-`http://127.0.0.1:5000`
+Access the deployed Grocery Store Sales Analysis dashboard:
+
+https://grocery-store-sales-analysis-1.onrender.com/
 
 ### Available API Endpoints
 
